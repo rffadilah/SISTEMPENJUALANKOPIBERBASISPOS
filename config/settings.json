@@ -1,0 +1,11 @@
+{
+    "store_name": "RIZZCOFFEE",
+    "address": "Jl. Lengkong Barang RT 01\/06",
+    "phone": "0858-8598-3487",
+    "receipt_footer": "Terima kasih atas kunjungan Anda!",
+    "currency": "Rp",
+    "tax_percent": 0.5,
+    "timezone": "Asia\/Jakarta",
+    "print_qr": true,
+    "logo": "assets\/img\/logo-new.png"
+}
